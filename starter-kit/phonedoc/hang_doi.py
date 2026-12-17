@@ -63,18 +63,36 @@ class LinkedQueue:
         # HOAN_THIEN
         return self._size
 
-    def roi_hang(self, value):
+    def roi_hang(self, value) -> bool:
         """PHA 2 (Mục 4.6). Máy có mã bảo hành value rời hàng: bỏ node đầu tiên có giá trị value.
         Có thì trả True, không có thì trả False và hàng giữ nguyên."""
         # PHA_2
-        pass
+        """Tìm và gỡ node đầu tiên có node.value == value khỏi hàng đợi.
+
+        Trả về True nếu tìm thấy và gỡ thành công, ngược lại trả về False.
+        Độ phức tạp bộ nhớ phụ: O(1).
+        """
         prev = None
-        current = self.head
-        while current is not None:
-            if current.value == value:
+        curr = self.head
+
+        while curr is not None:
+            if curr.value == value:
                 if prev is None:
-                    current = self.head.next
+                    # Xoá node đầu hàng (bao gồm cả trường hợp hàng chỉ có 1 node)
+                    self.head = curr.next
                 else:
-                    prev.next = current.next
-                if prev is self.tail:
-                    self.ta
+                    # Xoá node ở giữa hoặc cuối hàng
+                    prev.next = curr.next
+
+                if curr is self.tail:
+                    # Cập nhật tail về node đứng trước (là None nếu hàng chỉ có 1 node)
+                    self.tail = prev
+
+                curr.next = None
+                self._size -= 1
+                return True
+
+            prev = curr
+            curr = curr.next
+
+        return False
