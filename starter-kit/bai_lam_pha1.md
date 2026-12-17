@@ -12,7 +12,7 @@
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
 | tim_may | 0(n) |Bơi vì phải duyệt hết 1 danh sách mã bảo hành thì mới xác định được mã bảo hành cần tìm có trong danh sách không |
-| loc_trung | 0(n)| |
+| loc_trung | 0(n)| bởi vì việc lọc trùng trong trường hợp xấu nhất là trùng mã đầu cuối nên phải duyệt đến cuối|
 | goi_het | | 0(n^2)|
 
 ## 4.2. Hàng máy chờ kiểm tra
