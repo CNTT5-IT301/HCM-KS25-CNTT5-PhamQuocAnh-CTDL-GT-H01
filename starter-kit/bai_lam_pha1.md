@@ -1,19 +1,19 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ tên:**
+- **Họ tên:** Pham Quoc Anh
 - **Lớp:** CNTT5
 - **Link repository:** https://github.com/CNTT5-IT301/HCM-KS25-CNTT5-PhamQuocAnh-CTDL-GT-H01.git
 - **Hệ điều hành (Windows/macOS):** MacOS
-- **Phiên bản Python (gõ `python --version`):**
+- **Phiên bản Python (gõ `python --version`):** Python 3.9.6
 
 ## 4.1. Phân tích độ phức tạp
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_may | | |
-| loc_trung | | |
-| goi_het | | |
+| tim_may | 0(n) |Bơi vì phải duyệt hết 1 danh sách mã bảo hành thì mới xác định được mã bảo hành cần tìm có trong danh sách không |
+| loc_trung | 0(n)| |
+| goi_het | | 0(n^2)|
 
 ## 4.2. Hàng máy chờ kiểm tra
 
